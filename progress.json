@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T05:20:13.425Z",
+  "generated_at": "2026-12-01T05:18:01.187Z",
   "items": {
     "problem:96": {
       "kind": "problem",
@@ -1934,6 +1934,19 @@
       "last_pushed_at": "2026-11-30T05:20:10.544Z",
       "language": "python",
       "lines": 9
+    },
+    "problem:282": {
+      "kind": "problem",
+      "id": "282",
+      "title": "Calculate SVM Margin Width",
+      "difficulty": "easy",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/282",
+      "path": "problems/0282-calculate-svm-margin-width",
+      "first_solved_at": "2026-12-01T05:18:00.616Z",
+      "last_pushed_at": "2026-12-01T05:18:00.616Z",
+      "language": "python",
+      "lines": 7
     }
   }
 }
