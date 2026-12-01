@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T05:18:01.187Z",
+  "generated_at": "2026-12-01T05:18:29.809Z",
   "items": {
     "problem:96": {
       "kind": "problem",
@@ -1944,7 +1944,7 @@
       "url": "https://www.deep-ml.com/problems/282",
       "path": "problems/0282-calculate-svm-margin-width",
       "first_solved_at": "2026-12-01T05:18:00.616Z",
-      "last_pushed_at": "2026-12-01T05:18:00.616Z",
+      "last_pushed_at": "2026-12-01T05:18:29.028Z",
       "language": "python",
       "lines": 7
     }
